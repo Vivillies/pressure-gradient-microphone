@@ -1,5 +1,5 @@
 from helper.polar_diagram import PolarDiagram
 
-polarDiagram = PolarDiagram()
-polarDiagram.create_diagram()
+polarDiagram = PolarDiagram(ti=0.57)
+polarDiagram.create_diagram(frequency=10)
 # polarDiagram.microphone_differentiator()
